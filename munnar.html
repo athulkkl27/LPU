@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Mountain</title>
+    <link rel="icon" href="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.GtGnvDyxuzOyKO4HGvjqPgHaHa%3Fpid%3DApi&f=1&ipt=e19bd80725b6f04ceb1450979d3f19117df9fc89dcbea263e3f48f6ad1c5485e&ipo=images" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link href="submit_booking.php">
+</head>
+
+<body>
+    <div class="full-destination-details">
+        <h1>Munnar</h1>
+        <img src="https://th.bing.com/th/id/R.5f201d704fdb8dc6ce77e2fa1f51531f?rik=g7hhZJN6YIxXSg&riu=http%3a%2f%2f1.bp.blogspot.com%2f-zLz7QCv68kM%2fUy2D7pnJloI%2fAAAAAAAACZA%2f1JoZ1DWASN0%2fs1600%2fMunnar_Hill_Station.JPG&ehk=8DgZ2ab7sM%2bN7d17CSVkMRELNEU5nZKF5HxxdkamEqs%3d&risl=&pid=ImgRaw&r=0" alt="Munnar" class="full-destination-image" width="600" height="400">
+        <h2>2 Days | 1 Night<br>5 star Hotels<br>Kerela Food<br>10 Destinations</h2>
+        <h3>Mullapperiyar Arch Dam  | Tea Planation | Anamudi | Pine Forest </h3>
+        <p>Munnar is a beautiful hill station located in the Western Ghats of Kerala, India. It is known for its tea plantations, rolling hills, and scenic landscapes. Munnar is a popular destination for nature lovers and adventure enthusiasts.</p>
+        <h3>Price: ₹5,000 per person</h3>
+        <h3>🌟🌟🌟🌟🌟 </h3>
+        </div>
+        <div class="booking-form">
+            <h2>Book Your Seats Now!</h2>
+            <form action="submit_booking.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required><br><br>
+                
+                <label for="seats">Number of Seats:</label>
+                <input type="number" id="seats" name="seats" min="1" max="10" required><br><br>
+                
+                <input type="submit" value="Submit" method="post" action="submit_booking.php">
+            </form>
+            
+
+
+</body>
+</html>
