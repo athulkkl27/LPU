@@ -1,0 +1,38 @@
+body {
+    text-align: center;
+    position: relative;
+    opacity: 1; /* Reset body opacity */
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(/img/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 0.2; /* Adjust this value for desired background opacity */
+    z-index: -1;
+    pointer-events: none;
+}
+.destination-box {
+    display: flex;
+    flex-direction: column;
+    
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.full-destination-details{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
